@@ -1,0 +1,321 @@
+﻿position;code_reference;code_imprime;reseau_pcb;fonction_reference;autres_pastilles_meme_reseau;observation
+J501_1;CL03;CL03;OUT_LED_3;LED 3 (via 220 Ω);R412_2;Conforme au modèle
+J501_2;CL02;CL02;OUT_LED_2;LED 2 (via 220 Ω);R411_2;Conforme au modèle
+J501_3;CL04;CL04;OUT_LED_4;LED 4 (via 220 Ω);R413_2;Conforme au modèle
+J501_4;CL01;CL01;OUT_LED_1;LED 1 (via 220 Ω);R410_2;Conforme au modèle
+J501_5;CL05;CL05;OUT_LED_5;LED 5 (via 220 Ω);R414_2;Conforme au modèle
+J501_6;CL00;CL00;OUT_LED_0;LED 0 (via 220 Ω);R409_2;Conforme au modèle
+J501_7;CL06;CL06;OUT_LED_6;LED 6 (via 220 Ω);R415_2;Conforme au modèle
+J501_8;LTL7;LTL7;IN_SWL7;DIP-switch bas : interrupteur 8 (bit 7);R308_2, SW301_9;Conforme au modèle
+J501_9;CL07;CL07;OUT_LED_7;LED 7 (via 220 Ω);R416_2;Conforme au modèle
+J501_10;LTL6;LTL6;IN_SWL6;DIP-switch bas : interrupteur 7 (bit 6);R307_2, SW301_10;Conforme au modèle
+J501_11;CL11;CL11;OUT_LED_11;LED 11 (via 220 Ω);R420_2;Conforme au modèle
+J501_12;LTL5;LTL5;IN_SWL5;DIP-switch bas : interrupteur 6 (bit 5);R306_2, SW301_11;Conforme au modèle
+J501_13;CL10;CL10;OUT_LED_10;LED 10 (via 220 Ω);R419_2;Conforme au modèle
+J501_14;LTL4;LTL4;IN_SWL4;DIP-switch bas : interrupteur 5 (bit 4);R305_2, SW301_12;Conforme au modèle
+J501_15;CL09;CL09;OUT_LED_9;LED 9 (via 220 Ω);R418_2;Conforme au modèle
+J501_16;LTL3;LTL3;IN_SWL3;DIP-switch bas : interrupteur 4 (bit 3);R304_2, SW301_13;Conforme au modèle
+J501_17;CL08;CL08;OUT_LED_8;LED 8 (via 220 Ω);R417_2;Conforme au modèle
+J501_18;LTL2;LTL2;IN_SWL2;DIP-switch bas : interrupteur 3 (bit 2);R303_2, SW301_14;Conforme au modèle
+J501_19;CR2B;CR2B;OUT_LED_B2;LED RGB 2 : bleu;R426_2;Conforme au modèle
+J501_20;LTL1;LTL1;IN_SWL1;DIP-switch bas : interrupteur 2 (bit 1);R302_2, SW301_15;Conforme au modèle
+J501_21;CR2V;CR2V;OUT_LED_G2;LED RGB 2 : vert;R425_2;Conforme au modèle
+J501_22;LTL0;LTL0;IN_SWL0;DIP-switch bas : interrupteur 1 (bit 0);R301_2, SW301_16;Conforme au modèle
+J501_23;CR2R;CR2R;OUT_LED_R2;LED RGB 2 : rouge;R424_2;Conforme au modèle
+J501_24;LTH7;LTH7;IN_SWH7;DIP-switch haut : interrupteur 8 (bit 15);R316_2, SW302_9;Conforme au modèle
+J501_25;CR1B;CR1B;OUT_LED_B1;LED RGB 1 : bleu;R423_2;Conforme au modèle
+J501_26;LTH6;LTH6;IN_SWH6;DIP-switch haut : interrupteur 7 (bit 14);R315_2, SW302_10;Conforme au modèle
+J501_27;CR1V;CR1V;OUT_LED_G1;LED RGB 1 : vert;R422_2;Conforme au modèle
+J501_28;LTH5;LTH5;IN_SWH5;DIP-switch haut : interrupteur 6 (bit 13);R314_2, SW302_11;Conforme au modèle
+J501_29;CR1R;CR1R;OUT_LED_R1;LED RGB 1 : rouge;R421_2;Conforme au modèle
+J501_30;LTH4;LTH4;IN_SWH4;DIP-switch haut : interrupteur 5 (bit 12);R313_2, SW302_12;Conforme au modèle
+J501_31;AV01;AV01;IN_AIN1;Entrée analogique 1 du PCF8591 (via 1 kΩ);R204_1;Conforme au modèle
+J501_32;LTH3;LTH3;IN_SWH3;DIP-switch haut : interrupteur 4 (bit 11);R312_2, SW302_13;Conforme au modèle
+J501_33;AV02;AV02;IN_AIN2;Entrée analogique 2 du PCF8591 (via 1 kΩ);R205_1;Conforme au modèle
+J501_34;LTH2;LTH2;IN_SWH2;DIP-switch haut : interrupteur 3 (bit 10);R311_2, SW302_14;Conforme au modèle
+J501_35;AV03;AV03;IN_AIN3;Entrée analogique 3 du PCF8591 (via 1 kΩ);R206_1;Conforme au modèle
+J501_36;LTH1;LTH1;IN_SWH1;DIP-switch haut : interrupteur 2 (bit 9);R310_2, SW302_15;Conforme au modèle
+J501_37;CMC7;CMC7;MTX_COL7;Matrice : colonne 7 en mode direct (cathodes);U404_9;Conforme au modèle
+J501_38;LTH0;LTH0;IN_SWH0;DIP-switch haut : interrupteur 1 (bit 8);R309_2, SW302_16;Conforme au modèle
+J501_39;CMC6;CMC6;MTX_COL6;Matrice : colonne 6 en mode direct (cathodes);U404_8;Conforme au modèle
+J501_40;XO2-;XO2-;OUT_D2-;USB 2 : ligne D−;J105_2;Conforme au modèle
+J501_41;CMC5;CMC5;MTX_COL5;Matrice : colonne 5 en mode direct (cathodes);U404_7;Conforme au modèle
+J501_42;XO2+;XO2+;OUT_D2+;USB 2 : ligne D+;J105_3;Conforme au modèle
+J501_43;CMC4;CMC4;MTX_COL4;Matrice : colonne 4 en mode direct (cathodes);U404_6;Conforme au modèle
+J501_44;XO1-;XO1-;OUT_D1-;USB 1 : ligne D−;J104_2;Conforme au modèle
+J501_45;CMC3;CMC3;MTX_COL3;Matrice : colonne 3 en mode direct (cathodes);U404_5;Conforme au modèle
+J501_46;XO1+;XO1+;OUT_D1+;USB 1 : ligne D+;J104_3;Conforme au modèle
+J501_47;CMC2;CMC2;MTX_COL2;Matrice : colonne 2 en mode direct (cathodes);U404_4;Conforme au modèle
+J501_48;CML0;CML0;MTX_ROW0;Matrice : ligne 0 en mode direct (anodes);U402_2;Conforme au modèle
+J501_49;CMC1;CMC1;MTX_COL1;Matrice : colonne 1 en mode direct (cathodes);U404_3;Conforme au modèle
+J501_50;CML1;CML1;MTX_ROW1;Matrice : ligne 1 en mode direct (anodes);U402_3;Conforme au modèle
+J501_51;CMC0;CMC0;MTX_COL0;Matrice : colonne 0 en mode direct (cathodes);U404_2;Conforme au modèle
+J501_52;CML2;CML2;MTX_ROW2;Matrice : ligne 2 en mode direct (anodes);U402_4;Conforme au modèle
+J501_53;AN25;AN25;T2_CTRL;NE555 n°2 : Tension de contrôle (CONT, broche 5);U206_5;Conforme au modèle
+J501_54;CML3;CML3;MTX_ROW3;Matrice : ligne 3 en mode direct (anodes);U402_5;Conforme au modèle
+J501_55;AN26;AN26;T2_THR;NE555 n°2 : Seuil (THRES, broche 6);U206_6;Conforme au modèle
+J501_56;CML4;CML4;MTX_ROW4;Matrice : ligne 4 en mode direct (anodes);U402_6;Conforme au modèle
+J501_57;AN27;AN27;T2_DISC;NE555 n°2 : Décharge (DISCH, broche 7);U206_7;Conforme au modèle
+J501_58;CML5;CML5;MTX_ROW5;Matrice : ligne 5 en mode direct (anodes);U402_7;Conforme au modèle
+J501_59;AN22;AN22;T2_TRIG;NE555 n°2 : Déclenchement (TRIG, broche 2);U206_2;Conforme au modèle
+J501_60;CML6;CML6;MTX_ROW6;Matrice : ligne 6 en mode direct (anodes);U402_8;Conforme au modèle
+J501_61;LN23;LN23;T2_OUT;NE555 n°2 : Sortie (OUT, broche 3);U206_3;Conforme au modèle
+J501_62;CML7;CML7;MTX_ROW7;Matrice : ligne 7 en mode direct (anodes);U402_9;Conforme au modèle
+J501_63;CN24;CN24;T2_RST;NE555 n°2 : Remise à zéro (RESET, broche 4) – relier à VCC pour fonctionner;U206_4;Conforme au modèle
+J501_64;CSSB;CSSB;SEG_B;Afficheur 7 segments : segment B (via 220 Ω);R402_1;Conforme au modèle
+J501_65;AURF;AURF;AOP_REF;Référence mi-alimentation (≈ 2,5 V);C207_1, R215_1, R216_2;Conforme au modèle
+J501_66;CSSF;CSSF;SEG_F;Afficheur 7 segments : segment F (via 220 Ω);R406_1;Conforme au modèle
+J501_67;LIDS;LIDS;PIS_DATA;Sortie série QH du 74HC165;U209_9;Conforme au modèle
+J501_68;CSSA;CSSA;SEG_A;Afficheur 7 segments : segment A (via 220 Ω);R401_1;Conforme au modèle
+J501_69;CIQS;CIQS;PIS_CASC;Entrée série de chaînage du 74HC165;U209_10;Conforme au modèle
+J501_70;CSSE;CSSE;SEG_E;Afficheur 7 segments : segment E (via 220 Ω);R405_1;Conforme au modèle
+J501_71;CB01;CB01;NET_15;Commande de BUZ_A1, broche 1 via R428;R428_2;Conforme au modèle
+J501_72;CSSG;CSSG;SEG_G;Afficheur 7 segments : segment G (via 220 Ω);R407_1;Conforme au modèle
+J501_73;CB02;CB02;NET_16;Commande de BUZ_P1, broche 1 via R429;R429_2;Conforme au modèle
+J501_74;CSSC;CSSC;SEG_C;Afficheur 7 segments : segment C (via 220 Ω);R403_1;Conforme au modèle
+J501_75;CSD3;CSD3;DIG_3;Afficheur 7 segments : commun (cathode) du digit 3;U401_8;Conforme au modèle
+J501_76;CSSP;CSSP;SEG_DP;Afficheur 7 segments : point décimal (via 220 Ω);R408_1;Conforme au modèle
+J501_77;CSD2;CSD2;DIG_2;Afficheur 7 segments : commun (cathode) du digit 2;U401_9;Conforme au modèle
+J501_78;CSSD;CSSD;SEG_D;Afficheur 7 segments : segment D (via 220 Ω);R404_1;Conforme au modèle
+J501_79;CSD1;CSD1;DIG_1;Afficheur 7 segments : commun (cathode) du digit 1;U401_12;Conforme au modèle
+J501_80;CSD4;CSD4;DIG_4;Afficheur 7 segments : commun (cathode) du digit 4;U401_6;Conforme au modèle
+J502_1;XE01;XE01;EXT1_1;Extension capteur A (J401) : broche 1;J401_1;Conforme au modèle
+J502_2;XE02;XE02;EXT1_2;Extension capteur A (J401) : broche 2;J401_2;Conforme au modèle
+J502_3;LKC0;LKC0;KEY_C0;Clavier : colonne 0 (lue par le MCU);J301_5;Conforme au modèle
+J502_4;XE03;XE03;EXT1_3;Extension capteur A (J401) : broche 3;J401_3;Conforme au modèle
+J502_5;LKC1;LKC1;KEY_C1;Clavier : colonne 1;J301_6;Conforme au modèle
+J502_6;XE04;XE04;EXT1_4;Extension capteur A (J401) : broche 4;J401_4;Conforme au modèle
+J502_7;LKC2;LKC2;KEY_C2;Clavier : colonne 2;J301_7;Conforme au modèle
+J502_8;XE05;XE05;EXT1_5;Extension capteur A (J401) : broche 5;J401_5;Conforme au modèle
+J502_9;LKC3;LKC3;KEY_C3;Clavier : colonne 3;J301_8;Conforme au modèle
+J502_10;XE06;XE06;EXT1_6;Extension capteur A (J401) : broche 6;J401_6;Conforme au modèle
+J502_11;CICK;CICK;PIS_CLK;Horloge du 74HC165;U209_2;Conforme au modèle
+J502_12;XE07;XE07;EXT1_7;Extension capteur A (J401) : broche 7;J401_7;Conforme au modèle
+J502_13;CIPL;CIPL;PIS_LOAD;Chargement parallèle (actif bas) du 74HC165;U209_1;Conforme au modèle
+J502_14;XE08;XE08;EXT1_8;Extension capteur A (J401) : broche 8;J401_8;Conforme au modèle
+J502_15;LHQ7;LHQ7;SER_Q7;74HC595 : sortie Q7;U208_7;Conforme au modèle
+J502_16;XE09;XE09;EXT1_9;Extension capteur A (J401) : broche 9;J401_9;Conforme au modèle
+J502_17;LHQ6;LHQ6;SER_Q6;74HC595 : sortie Q6;U208_6;Conforme au modèle
+J502_18;XE10;XE10;EXT1_10;Extension capteur A (J401) : broche 10;J401_10;Conforme au modèle
+J502_19;LHQ5;LHQ5;SER_Q5;74HC595 : sortie Q5;U208_5;Conforme au modèle
+J502_20;XE11;XE11;EXT1_11;Extension capteur A (J401) : broche 11;J401_11;Conforme au modèle
+J502_21;LHQ4;LHQ4;SER_Q4;74HC595 : sortie Q4;U208_4;Conforme au modèle
+J502_22;XE12;XE12;EXT1_12;Extension capteur A (J401) : broche 12;J401_12;Conforme au modèle
+J502_23;LHQ3;LHQ3;SER_Q3;74HC595 : sortie Q3;U208_3;Conforme au modèle
+J502_24;XE13;XE13;EXT1_13;Extension capteur A (J401) : broche 13;J401_13;Conforme au modèle
+J502_25;LHQ2;LHQ2;SER_Q2;74HC595 : sortie Q2;U208_2;Conforme au modèle
+J502_26;XE14;XE14;EXT1_14;Extension capteur A (J401) : broche 14;J401_14;Conforme au modèle
+J502_27;LHQ1;LHQ1;SER_Q1;74HC595 : sortie Q1;U208_1;Conforme au modèle
+J502_28;XE15;XE15;EXT1_15;Extension capteur A (J401) : broche 15;J401_15;Conforme au modèle
+J502_29;XZ07;XZ07;SUPD_7;Support 20 broches (XS202) : patte 7;XS202_7;Conforme au modèle
+J502_30;XE16;XE16;EXT1_16;Extension capteur A (J401) : broche 16;J401_16;Conforme au modèle
+J502_31;XZ06;XZ06;SUPD_6;Support 20 broches (XS202) : patte 6;XS202_6;Conforme au modèle
+J502_32;LC01;LC01;IN_BTN1;Bouton poussoir 1 (niveau haut quand appuyé);R317_2, SW303_3, SW303_4;Conforme au modèle
+J502_33;XZ05;XZ05;SUPD_5;Support 20 broches (XS202) : patte 5;XS202_5;Conforme au modèle
+J502_34;LC02;LC02;IN_BTN2;Bouton poussoir 2 (niveau haut quand appuyé);R318_2, SW304_3, SW304_4;Conforme au modèle
+J502_35;XZ04;XZ04;SUPD_4;Support 20 broches (XS202) : patte 4;XS202_4;Conforme au modèle
+J502_36;CKR3;CKR3;KEY_R3;Clavier : ligne 3;J301_4;Conforme au modèle
+J502_37;XZ03;XZ03;SUPD_3;Support 20 broches (XS202) : patte 3;XS202_3;Conforme au modèle
+J502_38;CKR2;CKR2;KEY_R2;Clavier : ligne 2;J301_3;Conforme au modèle
+J502_39;XZ02;XZ02;SUPD_2;Support 20 broches (XS202) : patte 2;XS202_2;Conforme au modèle
+J502_40;CKR1;CKR1;KEY_R1;Clavier : ligne 1;J301_2;Conforme au modèle
+J502_41;XZ01;XZ01;SUPD_1;Support 20 broches (XS202) : patte 1;XS202_1;Conforme au modèle
+J502_42;CKR0;CKR0;KEY_R0;Clavier : ligne 0 (pilotée par le MCU);J301_1;Conforme au modèle
+J502_43;CDRS;CDRS;LCD_RS;LCD : sélection registre;U405_4;Conforme au modèle
+J502_44;XG01;XG01;EXT2_1;Extension capteur B (J402) : broche 1;J402_1;Conforme au modèle
+J502_45;CDEN;CDEN;LCD_EN;LCD : validation (Enable);U405_6;Conforme au modèle
+J502_46;XG02;XG02;EXT2_2;Extension capteur B (J402) : broche 2;J402_2;Conforme au modèle
+J502_47;CDD4;CDD4;LCD_D4;LCD : donnée D4;U405_11;Conforme au modèle
+J502_48;XG03;XG03;EXT2_3;Extension capteur B (J402) : broche 3;J402_3;Conforme au modèle
+J502_49;CDD5;CDD5;LCD_D5;LCD : donnée D5;U405_12;Conforme au modèle
+J502_50;XG04;XG04;EXT2_4;Extension capteur B (J402) : broche 4;J402_4;Conforme au modèle
+J502_51;CDD6;CDD6;LCD_D6;LCD : donnée D6;U405_13;Conforme au modèle
+J502_52;XG05;XG05;EXT2_5;Extension capteur B (J402) : broche 5;J402_5;Conforme au modèle
+J502_53;CDD7;CDD7;LCD_D7;LCD : donnée D7;U405_14;Conforme au modèle
+J502_54;XG06;XG06;EXT2_6;Extension capteur B (J402) : broche 6;J402_6;Conforme au modèle
+J502_55;CJI2;CJI2;MOT_IN2;Sens moteur A, entrée 2;U207_7;Conforme au modèle
+J502_56;XG07;XG07;EXT2_7;Extension capteur B (J402) : broche 7;J402_7;Conforme au modèle
+J502_57;CJI1;CJI1;MOT_IN1;Sens moteur A, entrée 1 du L293D;U207_2;Conforme au modèle
+J502_58;XG08;XG08;EXT2_8;Extension capteur B (J402) : broche 8;J402_8;Conforme au modèle
+J502_59;CJAE;CJAE;MOT_EN_A;Validation/vitesse PWM moteur A (EN1,2);U207_1;Conforme au modèle
+J502_60;XG09;XG09;EXT2_9;Extension capteur B (J402) : broche 9;J402_9;Conforme au modèle
+J502_61;CJBE;CJBE;MOT_EN_B;Validation/vitesse PWM moteur B (EN3,4);U207_9;Conforme au modèle
+J502_62;XG10;XG10;EXT2_10;Extension capteur B (J402) : broche 10;J402_10;Conforme au modèle
+J502_63;CJI3;CJI3;MOT_IN3;Sens moteur B, entrée 3;U207_10;Conforme au modèle
+J502_64;XG11;XG11;EXT2_11;Extension capteur B (J402) : broche 11;J402_11;Conforme au modèle
+J502_65;CJI4;CJI4;MOT_IN4;Sens moteur B, entrée 4;U207_15;Conforme au modèle
+J502_66;XG12;XG12;EXT2_12;Extension capteur B (J402) : broche 12;J402_12;Conforme au modèle
+J502_67;AP6C;AP6C;POT6_C;Curseur potentiomètre 6 (0 à −12 V);RV304_2;Conforme au modèle
+J502_68;XG13;XG13;EXT2_13;Extension capteur B (J402) : broche 13;J402_13;Conforme au modèle
+J502_69;AP4C;AP4C;POT4_C;Curseur potentiomètre 4 (0–5 V);RV302_2;Conforme au modèle
+J502_70;XG14;XG14;EXT2_14;Extension capteur B (J402) : broche 14;J402_14;Conforme au modèle
+J502_71;AP1A;AP1A;POT1_A;Potentiomètre 100 kΩ n°1 : borne A (C = curseur via 1 kΩ);RV201_1;Conforme au modèle
+J502_72;XG15;XG15;EXT2_15;Extension capteur B (J402) : broche 15;J402_15;Conforme au modèle
+J502_73;AP1B;AP1B;POT1_B;Potentiomètre 100 kΩ n°1 : borne B (C = curseur via 1 kΩ);RV201_3;Conforme au modèle
+J502_74;XG16;XG16;EXT2_16;Extension capteur B (J402) : broche 16;J402_16;Conforme au modèle
+J502_75;AP3C;AP3C;POT3_C;Curseur potentiomètre 3 (0–5 V);RV301_2;Conforme au modèle
+J502_76;LC03;LC03;IN_BTN3;Bouton poussoir 3 (niveau haut quand appuyé);J503_5, R319_2, SW305_3, SW305_4;Conforme au modèle
+J502_77;AP5C;AP5C;POT5_C;Curseur potentiomètre 5 (0 à +12 V);RV303_2;Conforme au modèle
+J502_78;LC04;LC04;IN_BTN4;Bouton poussoir 4 (niveau haut quand appuyé);J503_3, R320_2, SW306_3, SW306_4;Conforme au modèle
+J502_79;AP2A;AP2A;POT2_A;Potentiomètre 100 kΩ n°2 : borne A (C = curseur via 1 kΩ);RV202_1;Conforme au modèle
+J502_80;AP2B;AP2B;POT2_B;Potentiomètre 100 kΩ n°2 : borne B (C = curseur via 1 kΩ);RV202_3;Conforme au modèle
+J503_1;AP2C;AP2C;POT2_C;Potentiomètre 100 kΩ n°2 : borne C (C = curseur via 1 kΩ);R218_1;Conforme au modèle
+J503_2;LHQ0;LHQ0;SER_Q0;74HC595 : sortie Q0;U208_15;Conforme au modèle
+J503_3;LC04;LC04;IN_BTN4;Bouton poussoir 4 (niveau haut quand appuyé);J502_78, R320_2, SW306_3, SW306_4;Conforme au modèle
+J503_4;CHDI;CHDI;SER_DATA;Donnée série du 74HC595;U208_14;Conforme au modèle
+J503_5;LC03;CHDI;IN_BTN3;Bouton poussoir 3 (niveau haut quand appuyé);J502_76, R319_2, SW305_3, SW305_4;Code imprimé erroné : utiliser LC03
+J503_6;CHLA;CHLA;SER_LATCH;Verrouillage des sorties du 74HC595;U208_12;Conforme au modèle
+J503_7;AP1C;AP1C;POT1_C;Potentiomètre 100 kΩ n°1 : borne C (C = curseur via 1 kΩ);R217_1;Conforme au modèle
+J503_8;CHCK;CHCK;SER_CLK;Horloge de décalage du 74HC595;U208_11;Conforme au modèle
+J503_9;XF40;XF40;PIC_40;PIC16F77 broche 40 : RB7/PGD;U210_40;Conforme au modèle
+J503_10;CHRA;CHRA;SER_RAZ;Remise à zéro (actif bas) du 74HC595;J504_20, R232_2, U208_10;Conforme au modèle
+J503_11;XF39;XF39;PIC_39;PIC16F77 broche 39 : RB6/PGC;U210_39;Conforme au modèle
+J503_12;LHQS;LHQS;SER_CASC;Sortie série de chaînage du 74HC595;U208_9;Conforme au modèle
+J503_13;XF38;XF38;PIC_38;PIC16F77 broche 38 : RB5;U210_38;Conforme au modèle
+J503_14;XF37;XF37;PIC_37;PIC16F77 broche 37 : RB4;U210_37;Conforme au modèle
+J503_15;XF36;XF36;PIC_36;PIC16F77 broche 36 : RB3 (E/S numérique, sans LVP);U210_36;Conforme au modèle
+J503_16;XF35;XF35;PIC_35;PIC16F77 broche 35 : RB2;U210_35;Conforme au modèle
+J503_17;XF34;XF34;PIC_34;PIC16F77 broche 34 : RB1;U210_34;Conforme au modèle
+J503_18;XF33;XF33;PIC_33;PIC16F77 broche 33 : RB0/INT;U210_33;Conforme au modèle
+J503_19;XF30;XF30;PIC_30;PIC16F77 broche 30 : RD7/PSP7;U210_30;Conforme au modèle
+J503_20;XF29;XF29;PIC_29;PIC16F77 broche 29 : RD6/PSP6;U210_29;Conforme au modèle
+J503_21;XF28;XF28;PIC_28;PIC16F77 broche 28 : RD5/PSP5;U210_28;Conforme au modèle
+J503_22;XF27;XF27;PIC_27;PIC16F77 broche 27 : RD4/PSP4;U210_27;Conforme au modèle
+J503_23;XF26;XF26;PIC_26;PIC16F77 broche 26 : RC7/RX/DT;U210_26;Conforme au modèle
+J503_24;CF01;CF01;PIC_1;PIC16F77 broche 1 : MCLR/VPP;U210_1;Conforme au modèle
+J503_25;XF02;XF02;PIC_2;PIC16F77 broche 2 : RA0/AN0;U210_2;Conforme au modèle
+J503_26;XF03;XF03;PIC_3;PIC16F77 broche 3 : RA1/AN1;U210_3;Conforme au modèle
+J503_27;XF04;XF04;PIC_4;PIC16F77 broche 4 : RA2/AN2;U210_4;Conforme au modèle
+J503_28;XF05;XF05;PIC_5;PIC16F77 broche 5 : RA3/AN3/VREF;U210_5;Conforme au modèle
+J503_29;XF06;XF06;PIC_6;PIC16F77 broche 6 : RA4/T0CKI;U210_6;Conforme au modèle
+J503_30;XF07;XF07;PIC_7;PIC16F77 broche 7 : RA5/AN4/SS;U210_7;Conforme au modèle
+J503_31;XF08;XF08;PIC_8;PIC16F77 broche 8 : RE0/RD/AN5;U210_8;Conforme au modèle
+J503_32;XF09;XF09;PIC_9;PIC16F77 broche 9 : RE1/WR/AN6;U210_9;Conforme au modèle
+J503_33;XF10;XF10;PIC_10;PIC16F77 broche 10 : RE2/CS/AN7;U210_10;Conforme au modèle
+J503_34;XFO1;XFO1;OSC1;PIC16F77 broche 13 : OSC1/CLKIN;U210_13;Conforme au modèle
+J503_35;XFO2;XFO2;OSC2;PIC16F77 broche 14 : OSC2/CLKOUT;U210_14;Conforme au modèle
+J503_36;XF15;XF15;PIC_15;PIC16F77 broche 15 : RC0/T1OSO/T1CKI;U210_15;Conforme au modèle
+J503_37;XF16;XF16;PIC_16;PIC16F77 broche 16 : RC1/T1OSI/CCP2;U210_16;Conforme au modèle
+J503_38;XF17;XF17;PIC_17;PIC16F77 broche 17 : RC2/CCP1;U210_17;Conforme au modèle
+J503_39;XF18;XF18;PIC_18;PIC16F77 broche 18 : RC3/SCK/SCL;U210_18;Conforme au modèle
+J503_40;XF19;XF19;PIC_19;PIC16F77 broche 19 : RD0/PSP0;U210_19;Conforme au modèle
+J503_41;XF20;XF20;PIC_20;PIC16F77 broche 20 : RD1/PSP1;U210_20;Conforme au modèle
+J503_42;XF25;XF25;PIC_25;PIC16F77 broche 25 : RC6/TX/CK;U210_25;Conforme au modèle
+J503_43;XF24;XF24;PIC_24;PIC16F77 broche 24 : RC5/SDO;U210_24;Conforme au modèle
+J503_44;XF23;XF23;PIC_23;PIC16F77 broche 23 : RC4/SDI/SDA;U210_23;Conforme au modèle
+J503_45;XF22;XF22;PIC_22;PIC16F77 broche 22 : RD3/PSP3;U210_22;Conforme au modèle
+J503_46;XF21;XF21;PIC_21;PIC16F77 broche 21 : RD2/PSP2;U210_21;Conforme au modèle
+J503_47;LQS7;LQS7;CMD_CS7;Sélection 7 après le buffer 74HC245;U407_11;Conforme au modèle
+J503_48;LQS6;LQS6;CMD_CS6;Sélection 6 après le buffer 74HC245;U407_12;Conforme au modèle
+J503_49;XZ08;XZ08;SUPD_8;Support 20 broches (XS202) : patte 8;XS202_8;Conforme au modèle
+J503_50;XZ10;XZ10;SUPD_10;Support 20 broches (XS202) : patte 10;XS202_10;Conforme au modèle
+J503_51;XZ09;XZ09;SUPD_9;Support 20 broches (XS202) : patte 9;XS202_9;Conforme au modèle
+J503_52;XW01;XW01;SUPA_1;Support 8 broches (XS201) : patte 1;XS201_1;Conforme au modèle
+J503_53;XW08;XW08;SUPA_8;Support 8 broches (XS201) : patte 8;XS201_8;Conforme au modèle
+J503_54;NX00;J5BK;NET_17;Broche isolée dans l’export du PCB;;"Isolée ; ne pas utiliser"
+J503_55;PFVP;PFVP;PIC_VPP;ICSP J203 : MCLR/VPP;J203_1, J503_56;Conforme au modèle
+J503_56;PFVP;PFVP;PIC_VPP;ICSP J203 : MCLR/VPP;J203_1, J503_55;Conforme au modèle
+J503_57;PFVD;PFVD;PIC_VDD;ICSP J203 : alimentation cible;J203_2, J503_58;Conforme au modèle
+J503_58;PFVD;PFVD;PIC_VDD;ICSP J203 : alimentation cible;J203_2, J503_57;Conforme au modèle
+J503_59;PFVS;PFVS;PIC_VSS;ICSP J203 : masse;J203_3, J503_60;Conforme au modèle
+J503_60;PFVS;PFVS;PIC_VSS;ICSP J203 : masse;J203_3, J503_59;Conforme au modèle
+J503_61;IFPD;IFPD;PIC_PGD;ICSP J203 : données (RB7);J203_4, J503_62;Conforme au modèle
+J503_62;IFPD;IFPD;PIC_PGD;ICSP J203 : données (RB7);J203_4, J503_61;Conforme au modèle
+J503_63;CFPC;CFPC;PIC_PGC;ICSP J203 : horloge (RB6);J203_5;Conforme au modèle
+J503_64;CFLV;CFLV;PIC_LVP;J203-6 : réserve, ne pas raccorder pour la programmation du PIC16F77;J203_6;Conforme au modèle
+J503_65;XW07;XW07;SUPA_7;Support 8 broches (XS201) : patte 7;XS201_7;Conforme au modèle
+J503_66;XW05;XW05;SUPA_5;Support 8 broches (XS201) : patte 5;XS201_5;Conforme au modèle
+J503_67;XW06;XW06;SUPA_6;Support 8 broches (XS201) : patte 6;XS201_6;Conforme au modèle
+J503_68;XZ19;XZ19;SUPD_19;Support 20 broches (XS202) : patte 19;XS202_19;Conforme au modèle
+J503_69;XZ20;XZ20;SUPD_20;Support 20 broches (XS202) : patte 20;XS202_20;Conforme au modèle
+J503_70;XZ17;XZ17;SUPD_17;Support 20 broches (XS202) : patte 17;XS202_17;Conforme au modèle
+J503_71;XZ18;XZ18;SUPD_18;Support 20 broches (XS202) : patte 18;XS202_18;Conforme au modèle
+J503_72;XZ15;XZ15;SUPD_15;Support 20 broches (XS202) : patte 15;XS202_15;Conforme au modèle
+J503_73;XZ16;XZ16;SUPD_16;Support 20 broches (XS202) : patte 16;XS202_16;Conforme au modèle
+J503_74;XZ13;XZ13;SUPD_13;Support 20 broches (XS202) : patte 13;XS202_13;Conforme au modèle
+J503_75;XZ14;XZ14;SUPD_14;Support 20 broches (XS202) : patte 14;XS202_14;Conforme au modèle
+J503_76;XZ11;XZ11;SUPD_11;Support 20 broches (XS202) : patte 11;XS202_11;Conforme au modèle
+J503_77;XZ12;XZ12;SUPD_12;Support 20 broches (XS202) : patte 12;XS202_12;Conforme au modèle
+J503_78;XW03;XW03;SUPA_3;Support 8 broches (XS201) : patte 3;XS201_3;Conforme au modèle
+J503_79;XW04;XW04;SUPA_4;Support 8 broches (XS201) : patte 4;XS201_4;Conforme au modèle
+J503_80;XW02;XW02;SUPA_2;Support 8 broches (XS201) : patte 2;XS201_2;Conforme au modèle
+J504_1;CID4;CID4;PIS_D4;74HC165 : entrée parallèle D4;U209_3;Conforme au modèle
+J504_2;CID6;CID6;PIS_D6;74HC165 : entrée parallèle D6;U209_5;Conforme au modèle
+J504_3;CID5;CID5;PIS_D5;74HC165 : entrée parallèle D5;U209_4;Conforme au modèle
+J504_4;LIQN;LIQN;PIS_QN;Sortie série inversée du 74HC165;U209_7;Conforme au modèle
+J504_5;CID7;CID7;PIS_D7;74HC165 : entrée parallèle D7;U209_6;Conforme au modèle
+J504_6;CN14;CN14;T1_RST;NE555 n°1 : Remise à zéro (RESET, broche 4) – relier à VCC pour fonctionner;U205_4;Conforme au modèle
+J504_7;CIIN;CIIN;PIS_INH;Inhibition d'horloge du 74HC165;J504_18, R234_2, U209_15;Conforme au modèle
+J504_8;LN13;LN13;T1_OUT;NE555 n°1 : Sortie (OUT, broche 3);U205_3;Conforme au modèle
+J504_9;CID3;CID3;PIS_D3;74HC165 : entrée parallèle D3;U209_14;Conforme au modèle
+J504_10;AN12;AN12;T1_TRIG;NE555 n°1 : Déclenchement (TRIG, broche 2);U205_2;Conforme au modèle
+J504_11;CID2;CID2;PIS_D2;74HC165 : entrée parallèle D2;U209_13;Conforme au modèle
+J504_12;AN15;AN15;T1_CTRL;NE555 n°1 : Tension de contrôle (CONT, broche 5);U205_5;Conforme au modèle
+J504_13;CID1;CID1;PIS_D1;74HC165 : entrée parallèle D1;U209_12;Conforme au modèle
+J504_14;AN16;AN16;T1_THR;NE555 n°1 : Seuil (THRES, broche 6);U205_6;Conforme au modèle
+J504_15;CID0;CID0;PIS_D0;74HC165 : entrée parallèle D0;U209_11;Conforme au modèle
+J504_16;AN17;AN17;T1_DISC;NE555 n°1 : Décharge (DISCH, broche 7);U205_7;Conforme au modèle
+J504_17;CQA0;CQA0;CMD_A0;Décodeur 74HC138 : adresse A0;U406_1;Conforme au modèle
+J504_18;CIIN;CIIN;PIS_INH;Inhibition d'horloge du 74HC165;J504_7, R234_2, U209_15;Conforme au modèle
+J504_19;CQA1;CQA1;CMD_A1;Décodeur 74HC138 : adresse A1;U406_2;Conforme au modèle
+J504_20;CHRA;CHRA;SER_RAZ;Remise à zéro (actif bas) du 74HC595;J503_10, R232_2, U208_10;Conforme au modèle
+J504_21;CQA2;CQA2;CMD_A2;Décodeur 74HC138 : adresse A2;U406_3;Conforme au modèle
+J504_22;CHOE;CHOE;SER_OE;Activation des sorties (actif bas) du 74HC595;R233_2, U208_13;Conforme au modèle
+J504_23;LYY0;LYY0;DEC_Y0;Sortie Y0 du 74HC138 avant le buffer;U406_15, U407_2;Conforme au modèle
+J504_24;AMIS;AMIS;MTX_ISET;Broche ISET du MAX7219 (réglage luminosité);R430_1, U403_18;Conforme au modèle
+J504_25;LYY1;LYY1;DEC_Y1;Sortie Y1 du 74HC138 avant le buffer;U406_14, U407_3;Conforme au modèle
+J504_26;CMCK;CMCK;MTX_CLK;Horloge SPI du MAX7219;U403_13;Conforme au modèle
+J504_27;LYY2;LYY2;DEC_Y2;Sortie Y2 du 74HC138 avant le buffer;U406_13, U407_4;Conforme au modèle
+J504_28;CMCS;CMCS;MTX_CS;Sélection (LOAD) du MAX7219;U403_12;Conforme au modèle
+J504_29;LYY3;LYY3;DEC_Y3;Sortie Y3 du 74HC138 avant le buffer;U406_12, U407_5;Conforme au modèle
+J504_30;CMDI;CMDI;MTX_DIN;Donnée SPI du MAX7219;U403_1;Conforme au modèle
+J504_31;LYY4;LYY4;DEC_Y4;Sortie Y4 du 74HC138 avant le buffer;U406_11, U407_6;Conforme au modèle
+J504_32;LMDO;LMDO;MTX_DOUT;Sortie de chaînage du MAX7219;U403_24;Conforme au modèle
+J504_33;LYY5;LYY5;DEC_Y5;Sortie Y5 du 74HC138 avant le buffer;U406_10, U407_7;Conforme au modèle
+J504_34;AA07;AA07;IN_CH7;Canal 7 du MCP3008 (via 1 kΩ);R214_2;Conforme au modèle
+J504_35;LYY6;LYY6;DEC_Y6;Sortie Y6 du 74HC138 avant le buffer;U406_9, U407_8;Conforme au modèle
+J504_36;AA06;AA06;IN_CH6;Canal 6 du MCP3008 (via 1 kΩ);R213_2;Conforme au modèle
+J504_37;LYY7;LYY7;DEC_Y7;Sortie Y7 du 74HC138 avant le buffer;U406_7, U407_9;Conforme au modèle
+J504_38;AA05;AA05;IN_CH5;Canal 5 du MCP3008 (via 1 kΩ);R212_2;Conforme au modèle
+J504_39;LQS0;LQS0;CMD_CS0;Sélection 0 après le buffer 74HC245;U407_18;Conforme au modèle
+J504_40;AA04;AA04;IN_CH4;Canal 4 du MCP3008 (via 1 kΩ);R211_2;Conforme au modèle
+J504_41;LQS1;LQS1;CMD_CS1;Sélection 1 après le buffer 74HC245;U407_17;Conforme au modèle
+J504_42;AA03;AA03;IN_CH3;Canal 3 du MCP3008 (via 1 kΩ);R210_2;Conforme au modèle
+J504_43;LQS2;LQS2;CMD_CS2;Sélection 2 après le buffer 74HC245;U407_16;Conforme au modèle
+J504_44;AA02;AA02;IN_CH2;Canal 2 du MCP3008 (via 1 kΩ);R209_2;Conforme au modèle
+J504_45;LQS3;LQS3;CMD_CS3;Sélection 3 après le buffer 74HC245;U407_15;Conforme au modèle
+J504_46;AA01;AA01;IN_CH1;Canal 1 du MCP3008 (via 1 kΩ);R208_2;Conforme au modèle
+J504_47;LQS4;LQS4;CMD_CS4;Sélection 4 après le buffer 74HC245;U407_14;Conforme au modèle
+J504_48;AA00;AA00;IN_CH0;Canal 0 du MCP3008 (via 1 kΩ);R207_2;Conforme au modèle
+J504_49;LQS5;LQS5;CMD_CS5;Sélection 5 après le buffer 74HC245;U407_13;Conforme au modèle
+J504_50;AA0P;AA0P;CH0_P;Canal 0 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R207_1, U202_1;Conforme au modèle
+J504_51;PUV+;PUV+;AOP_VP;Alimentation positive des LM358 (5 V ou +12 V selon SW201);C203_1, C205_1, SW201_2, U203_8, U204_8;Conforme au modèle
+J504_52;AA1P;AA1P;CH1_P;Canal 1 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R208_1, U202_2;Conforme au modèle
+J504_53;PUV-;PUV-;AOP_VM;Alimentation négative des LM358 (0 V ou −12 V selon SW202);C204_1, C206_1, SW202_2, U203_4, U204_4;Conforme au modèle
+J504_54;AA2P;AA2P;CH2_P;Canal 2 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R209_1, U202_3;Conforme au modèle
+J504_55;AU3P;AU3P;AOP_EP3;LM358 amplificateur 3 : entrée non inverseuse;U204_3;Conforme au modèle
+J504_56;AA3P;AA3P;CH3_P;Canal 3 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R210_1, U202_4;Conforme au modèle
+J504_57;AU3M;AU3M;AOP_EM3;LM358 amplificateur 3 : entrée inverseuse;U204_2;Conforme au modèle
+J504_58;AA4P;AA4P;CH4_P;Canal 4 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R211_1, U202_5;Conforme au modèle
+J504_59;AU3S;AU3S;AOP_S3;LM358 amplificateur 3 : sortie;U204_1;Conforme au modèle
+J504_60;AA7P;AA7P;CH7_P;Canal 7 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R214_1, U202_8;Conforme au modèle
+J504_61;AU4P;AU4P;AOP_EP4;LM358 amplificateur 4 : entrée non inverseuse;U204_5;Conforme au modèle
+J504_62;AA6P;AA6P;CH6_P;Canal 6 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R213_1, U202_7;Conforme au modèle
+J504_63;AU4M;AU4M;AOP_EM4;LM358 amplificateur 4 : entrée inverseuse;U204_6;Conforme au modèle
+J504_64;AA5P;AA5P;CH5_P;Canal 5 du MCP3008 côté puce (après la résistance 1 kΩ) – point de mesure;R212_1, U202_6;Conforme au modèle
+J504_65;AU4S;AU4S;AOP_S4;LM358 amplificateur 4 : sortie;U204_7;Conforme au modèle
+J504_66;CACS;CACS;ADC_CS;Sélection (actif bas) du MCP3008;U202_10;Conforme au modèle
+J504_67;AU1P;AU1P;AOP_EP1;LM358 amplificateur 1 : entrée non inverseuse;U203_3;Conforme au modèle
+J504_68;CADI;CADI;ADC_MOSI;Donnée MCU → MCP3008 (MOSI);U202_11;Conforme au modèle
+J504_69;AU1M;AU1M;AOP_EM1;LM358 amplificateur 1 : entrée inverseuse;U203_2;Conforme au modèle
+J504_70;LADO;LADO;ADC_MISO;Donnée MCP3008 → MCU (MISO);U202_12;Conforme au modèle
+J504_71;AU1S;AU1S;AOP_S1;LM358 amplificateur 1 : sortie;U203_1;Conforme au modèle
+J504_72;CACK;CACK;ADC_CLK;Horloge SPI du MCP3008;U202_13;Conforme au modèle
+J504_73;AU2S;AU2S;AOP_S2;LM358 amplificateur 2 : sortie;U203_7;Conforme au modèle
+J504_74;XVOS;XVOS;OSC;Broche OSC du PCF8591 (laisser libre);U201_11;Conforme au modèle
+J504_75;AU2M;AU2M;AOP_EM2;LM358 amplificateur 2 : entrée inverseuse;U203_6;Conforme au modèle
+J504_76;AVDA;AVDA;OUT_DAC;Sortie DAC 8 bits du PCF8591 (0–5 V);U201_15;Conforme au modèle
+J504_77;AU2P;AU2P;AOP_EP2;LM358 amplificateur 2 : entrée non inverseuse;U203_5;Conforme au modèle
+J504_78;CVCL;CVCL;ADC_SCL;Horloge I2C du PCF8591;R202_2, U201_10;Conforme au modèle
+J504_79;AV00;AV00;IN_AIN0;Entrée analogique 0 du PCF8591 (via 1 kΩ);R203_1;Conforme au modèle
+J504_80;IVDA;IVDA;ADC_SDA;Données I2C du PCF8591 (adresse 0x48);R201_2, U201_9;Conforme au modèle
