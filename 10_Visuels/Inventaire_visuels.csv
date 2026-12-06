@@ -1,0 +1,15 @@
+﻿Fichier source,Chemin repository,Description,Largeur px,Hauteur px,Taille octets,SHA-256
+3D_PCB1_2026-12-06.webp,Carte_3D/Vue_isometrique.webp,"Vue générale de la carte assemblée, sans boîtier.",2048,1201,208526,a86fe5eff7cb092bbbf39758ff5c3ab0f37c486ac10544d677a00ad9ec065776
+3D_PCB1_2026-12-06 (1).webp,Carte_3D/Vue_dessus.webp,"Face supérieure : organes de TP, connecteurs et sérigraphie.",2048,1615,414644,4e5aa628a5451b948b22c941138c89d480608535a756a649beb701e95fdd2850
+3D_PCB1_2026-12-06 (2).webp,Carte_3D/Vue_dessous.webp,"Face inférieure : composants, soudures modélisées et routage apparent.",2048,1615,339414,148500aa6019e21f0086881547a385eceaddce7a41e9f242a04374674c2cb587
+3D_PCB1_2026-12-06 (3).webp,Carte_3D/Vue_gauche.webp,Profil du côté des borniers moteur.,2048,402,31236,c0c5e19735fb25a730773acc7c68410feb0a3983a9b1397b92c99a7b97b72817
+3D_PCB1_2026-12-06 (4).webp,Carte_3D/Vue_droite.webp,Profil du côté des entrées d’alimentation et ports USB.,2048,402,29674,53e68d2b421796acea6c4f6d9a99b10e8f9dbbc2660829323d20b00ef4ac3896
+3D_PCB1_2026-12-06 (5).webp,Carte_3D/Vue_avant.webp,Profil du côté du bandeau de connexion J501 à J504.,2048,317,22534,1e922276980ee59bf9012883aedecb0039827e55251bb5ce96ef747c8c8c7ad8
+3D_PCB1_2026-12-06 (6).webp,Carte_3D/Vue_arriere.webp,Profil du côté de la rangée de LED et des afficheurs.,2048,317,32054,767c2d8ee692ce4c903283e9b1fbbd42eb05ead62ebeb3cbe04597fa668cd7e6
+PCB_PCB1_2026-12-06 (1).webp,Routage/Top.webp,"Vue CAO du routage côté supérieur, avec superposition des couches visibles.",2048,1319,386990,1b6a27a1bccde95d3576ec04ab2038dda8dd8ea9a849e864f0b4328610f09a4c
+PCB_PCB1_2026-12-06.webp,Routage/Bottom.webp,"Vue CAO du routage côté inférieur, avec superposition des couches visibles.",2048,1319,283856,bf7af7080532bd60680c79ca465be06ffeab62fabb478e3af3e1cb725c03a046
+3D_PCB1_2026-12-06 (12).webp,Boitier/Vues_laterales/Vue_gauche.webp,Profil du boîtier côté borniers moteur.,2048,404,9362,95a4b54af7652aa668393a7577a88cf186f237a6b2085e1a175cb19ffd394747
+3D_PCB1_2026-12-06 (13).webp,Boitier/Vues_laterales/Vue_arriere.webp,Profil du boîtier côté rangée de LED.,2048,323,9176,89d7500c8edf497f4b6d1c8dcdb4528823a15eda7ca169a0012b45a9fdb223e1
+3D_PCB1_2026-12-06 (14).webp,Boitier/Vues_laterales/Vue_droite.webp,Profil du boîtier côté alimentation et USB.,2048,404,10924,43effe10288ee096841c9f1a6e120de87ce266aa8cd5cb3fe483d3c1cba0aadc
+3D_PCB1_2026-12-06 (15).webp,Boitier/Vue_eclatee_01.webp,"Vue en perspective du boîtier avec couvercle séparé, côté bandeau.",2048,1329,118518,5ad072753634ebaa2636ff9bf710c773ae3bd07314ac6a67f0fa926457337651
+3D_PCB1_2026-12-06 (16).webp,Boitier/Vue_eclatee_02.webp,"Autre perspective du boîtier avec couvercle séparé, côté alimentation.",1977,2048,201210,19b323863216a76ccfbdd8676a9d60f096ec3be4ba98699ca2e8f9ac94efdfe5
