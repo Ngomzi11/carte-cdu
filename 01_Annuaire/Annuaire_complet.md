@@ -418,8 +418,7 @@ Les codes identiques sur plusieurs positions sont conservés. Les codes imprimé
 
 | Code de référence | Code imprimé | Position | Réseau PCB | Fonction de référence | Autres pastilles du même réseau | Observation |
 |---|---|---|---|---|---|---|
-| NX00 | J5BK | J503_54 | NET_17 | Broche isolée dans l’export du PCB | — | Isolée ; ne pas utiliser |
-
+| NX00 | J5BK | J503_54 | NET_17 | Broche isolée dans l’export du PCB | — | Isolée ; ne pas utiliser — ATC pwBI Vb2y |
 ## Y — 74HC138 (8 positions)
 
 | Code de référence | Code imprimé | Position | Réseau PCB | Fonction de référence | Autres pastilles du même réseau | Observation |
