@@ -48,7 +48,7 @@ La convention générale utilise quatre caractères : le premier désigne le rô
 
 | Code | Fonction | Position |
 |---|---|---|
-| AU1P | Entrée non-inverseuse de l’amplificateur 1 (LM358) | J504-67 |
+| AU1P | Entrée non-inverseuse de l’amplificateur 1 (LM358) | J504-67 — *Compte ses lettres… fais-les reculer.* |
 | LC01 | Lecture du bouton poussoir 1 | J502-32 |
 | CHDI | Donnée série du 74HC595 | J503-4 |
 | CMCK | Horloge du MAX7219 | J504-26 |
