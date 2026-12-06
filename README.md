@@ -1,4 +1,3 @@
-> *Un trésor se cache peut-être ici… À vous de le trouver.*
 
 # Carte didactique universelle — CDU V3
 
@@ -93,3 +92,9 @@ Signaler les erreurs ou suggestions dans [GitHub Issues](https://github.com/Ngom
 Les documents historiques conservent leurs auteurs et leur dénomination d’origine. La licence de diffusion du projet et les autorisations de publication des archives doivent être confirmées avant diffusion publique ; aucune licence n’est attribuée par défaut dans ce dépôt.
 
 [Historique des révisions](09_Verification_et_maintenance/CHANGELOG.md) · [Registre des anomalies](09_Verification_et_maintenance/Anomalies_connues.md)
+
+
+
+
+
+> *Un trésor se cache peut-être ici… À vous de le trouver.*
