@@ -1,3 +1,5 @@
+> *Un trésor se cache peut-être ici… À vous de le trouver.*
+
 # Carte didactique universelle — CDU V3
 
 **École Supérieure Polytechnique de Dakar · Département de Génie électrique**
